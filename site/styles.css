@@ -570,3 +570,11 @@ html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after { anim
 .sweet p { margin: 0; font-style: italic; font-weight: 600; color: var(--leaf-ink); }
 .sweets-note { margin: clamp(32px, 4vw, 48px) 0 0; text-align: center; font: 600 .95rem/1.4 var(--font-body); letter-spacing: .03em; color: #3a352a; }
 @media (max-width: 640px) { .sweet-grid { grid-template-columns: 1fr; } }
+
+.fav-grid--3 { grid-template-columns: repeat(3, 1fr); max-width: 980px; margin-inline: auto; }
+@media (max-width: 900px) { .fav-grid--3 { grid-template-columns: repeat(2, 1fr); } }
+.menu-banner { aspect-ratio: 21 / 9; }
+.menu-banner img { object-position: 50% 20%; }
+.sweet-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.sweet-grid .sweet { flex: 0 1 calc(33.333% - 48px); min-width: 260px; }
+.sweet img { height: clamp(200px, 20vw, 280px); }
