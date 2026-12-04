@@ -715,3 +715,10 @@ html.a11y-readable { --font-display: Verdana, Arial, sans-serif; --font-body: Ve
 
 /* "the perfect pair" section: soft yellow pinstripe background */
 .section.sweets { background: #fff url("assets/brand/stripes.png") 0 0 / 72px auto repeat; }
+
+/* "fresh from the bar": same yellow pinstripes, dark text */
+.section.clips { background: #fff url("assets/brand/stripes.png") 0 0 / 72px auto repeat; }
+.section.clips h2 { color: var(--forest); }
+.section.clips figcaption, .section.clips figcaption span { color: #3a352a; }
+.section.clips figcaption strong { color: var(--forest); }
+.section.clips .clip .video-block { border-color: transparent; }
