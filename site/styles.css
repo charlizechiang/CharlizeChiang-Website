@@ -578,3 +578,19 @@ html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after { anim
 .sweet-grid { display: flex; flex-wrap: wrap; justify-content: center; }
 .sweet-grid .sweet { flex: 0 1 calc(33.333% - 48px); min-width: 260px; }
 .sweet img { height: clamp(200px, 20vw, 280px); }
+
+/* ---------- customer favorites: printed menu card ---------- */
+.menu-card { max-width: 1040px; }
+.mc-top { display: flex; justify-content: space-between; font: 500 1rem/1 var(--font-display); text-transform: uppercase; letter-spacing: .04em; color: #1c1a14; }
+.mc-top a { color: #1c1a14; text-decoration: none; }
+.mc-title { font: 400 clamp(2.6rem, 6.4vw, 5rem)/1 var(--font-display); text-transform: uppercase; letter-spacing: -.02em; color: #1c1a14; margin: clamp(36px, 5vw, 64px) 0 0; padding-bottom: 18px; border-bottom: 1.5px solid #1c1a14; width: fit-content; max-width: 100%; padding-right: 24px; }
+.mc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(36px, 5vw, 56px) clamp(20px, 3vw, 32px); margin: clamp(40px, 6vw, 72px) 0 clamp(36px, 5vw, 56px); }
+.mc { margin: 0; }
+.mc-img { aspect-ratio: 1 / 1.07; background: #d4cbbc url("assets/brand/stone-tile.jpg") center / cover; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.mc-img img { height: 74%; width: auto; filter: drop-shadow(18px 16px 10px rgba(40, 30, 18, .35)); transition: transform .25s; }
+.mc:hover .mc-img img { transform: translateY(-5px); }
+.mc-name { margin: 18px 0 6px; font: 400 1.35rem/1.15 var(--font-display); text-transform: uppercase; letter-spacing: 0; color: #1c1a14; }
+.mc-sub { margin: 0; padding-bottom: 14px; border-bottom: 1px solid #1c1a14; font: 500 .78rem/1.3 var(--font-body); text-transform: uppercase; letter-spacing: .03em; color: #3a352a; }
+.mc-ing { margin: 14px 0 0; font: 500 .78rem/1.45 var(--font-body); text-transform: uppercase; letter-spacing: .03em; color: #3a352a; }
+@media (max-width: 860px) { .mc-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .mc-grid { grid-template-columns: 1fr; } }
