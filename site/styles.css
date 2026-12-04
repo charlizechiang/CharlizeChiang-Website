@@ -617,3 +617,68 @@ html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after { anim
   .cm-head { grid-template-columns: 1fr; } .cm-head h2 { order: -1; }
   .cm-cols { grid-template-columns: 1fr; }
 }
+
+
+/* =========================================================
+   "Tony" vibe: handwritten Neucha everywhere, quiet cream page,
+   square photos, ◆ labels, rectangular buttons
+   ========================================================= */
+@font-face { font-family: "Neucha"; src: url("assets/fonts/neucha-latin-400-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --font-display: "Neucha", "Comic Neue", cursive; --font-body: "Neucha", "Comic Neue", cursive; --cream: #f6f0e4; --paper: #f6f0e4; --cream-deep: #efe7d6; }
+body { font-size: 1.16rem; letter-spacing: .01em; background: var(--cream); }
+h1, h2, h3, .h3 { font-weight: 400; letter-spacing: 0; }
+h2 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); }
+strong, b { font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.hero-copy h1 strong, .fav figcaption strong, .mc-name, .showcase figcaption strong, .clip figcaption strong, .beans-list strong, .menu-list strong { text-decoration: none; }
+
+/* header: text links separated by slashes, address + hours on the right */
+.site-header { background: rgba(246, 240, 228, .94); border-bottom: 0; }
+.header-inner { min-height: 78px; }
+.site-nav { gap: 0; }
+.site-nav a { padding: .4em .1em; border-radius: 0; font: 400 1.12rem/1 var(--font-display); background: none !important; color: var(--forest) !important; border: 0 !important; }
+.site-nav a:not(:last-child)::after { content: "/"; margin: 0 .55em; color: #8b8270; }
+.site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+.site-nav a:hover { color: var(--leaf-ink) !important; }
+.site-nav a.ext::after { content: none; }
+.site-nav a.ext:not(:last-child)::after { content: "/"; margin: 0 .55em; color: #8b8270; }
+.header-meta { margin: 0 0 0 24px; text-align: right; font: 400 .92rem/1.25 var(--font-body); color: var(--forest); white-space: nowrap; }
+@media (max-width: 1100px) { .header-meta { display: none; } }
+@media (max-width: 920px) { .site-nav a::after { content: none !important; } .site-nav a { padding: .9em .2em; font-size: 1.3rem; } }
+
+/* ◆ section labels */
+.label { font: 400 1.05rem/1 var(--font-body); color: var(--forest); letter-spacing: .02em; text-transform: lowercase; }
+.label::before { content: "◆"; font-size: .6em; vertical-align: .25em; margin-right: .55em; color: #7a1f1f; }
+.woven .label, .photo-bg .label, .on-dark .label { color: var(--on-dark-muted); }
+
+/* rectangular buttons */
+.btn { border-radius: 0; min-height: 44px; padding: .7em 1.5em; font: 400 1.12rem/1 var(--font-display); letter-spacing: .02em; }
+.btn:hover { transform: none; }
+
+/* square photos, no borders */
+.frame, .strip .frame, .collage-grid .frame, .video-block, .banana-hero, .menu-banner, .photo-bg .frame, .sig-video .video-block, .clip .video-block, .video-duo .video-block, .map-oval, .team-photo, .story-cols .frame, .collage .frame { border-radius: 0 !important; border: 0 !important; box-shadow: none !important; }
+.collage .frame { transform: none !important; }
+.map-oval { aspect-ratio: 4 / 3; }
+
+/* text tuning for the handwritten face */
+.intro p.caption { font-size: clamp(1.5rem, 2.6vw, 2.1rem); line-height: 1.35; }
+.hero-copy h1 { font-size: clamp(2.4rem, 5vw, 3.9rem); }
+.float-word { font-size: clamp(1.25rem, 2.2vw, 1.8rem); }
+.mc-title { font-weight: 400; text-transform: lowercase; letter-spacing: 0; font-size: clamp(3rem, 7vw, 5.4rem); border-bottom-width: 1px; }
+.mc-name { text-transform: lowercase; font-size: 1.55rem; }
+.mc-sub, .mc-ing { text-transform: lowercase; font-size: 1rem; letter-spacing: .01em; }
+.sweet figcaption { font-weight: 400; letter-spacing: .06em; text-transform: lowercase; font-size: 1.6rem; }
+.cm-head h2 { font-weight: 400; }
+.cm-group h3 { font-weight: 400; font-size: 1.6rem; text-transform: lowercase; letter-spacing: .02em; }
+.marquee span { font-weight: 400; text-transform: lowercase; letter-spacing: .04em; font-size: 1.15rem; }
+.menu-list .price { font-weight: 400; }
+.status-pill { font-weight: 400; font-size: 1rem; border-radius: 0; }
+.tag { font-family: var(--font-body); font-weight: 400; border-radius: 0; font-size: .85rem; }
+.sweets-note, .cm-note, .cm-band { font-family: var(--font-body); font-weight: 400; }
+.site-footer p, .footer-links a { font-size: 1.05rem; }
+
+/* merch section stays exactly as it was */
+.shop-collage { --font-display: "Outfit", system-ui, sans-serif; --font-body: "Nunito", system-ui, sans-serif; font-family: var(--font-body); font-size: 1.0625rem; }
+.shop-collage strong { text-decoration: none; }
+
+/* accessibility "readable font" still switches to a plain font */
+html.a11y-readable { --font-display: Verdana, Arial, sans-serif; --font-body: Verdana, Arial, sans-serif; }
