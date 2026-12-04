@@ -574,7 +574,7 @@ html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after { anim
 .fav-grid--3 { grid-template-columns: repeat(3, 1fr); max-width: 980px; margin-inline: auto; }
 @media (max-width: 900px) { .fav-grid--3 { grid-template-columns: repeat(2, 1fr); } }
 .menu-banner { aspect-ratio: 21 / 9; }
-.menu-banner img { object-position: 50% 20%; }
+.menu-banner img { object-position: 55% 62%; }
 .sweet-grid { display: flex; flex-wrap: wrap; justify-content: center; }
 .sweet-grid .sweet { flex: 0 1 calc(33.333% - 48px); min-width: 260px; }
 .sweet img { height: clamp(200px, 20vw, 280px); }
