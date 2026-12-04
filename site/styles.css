@@ -712,3 +712,6 @@ html.a11y-readable { --font-display: Verdana, Arial, sans-serif; --font-body: Ve
 .hero.beans-bg .float-word { font: 300 clamp(1rem, 2vw, 1.6rem)/1 "Outfit", system-ui, sans-serif; text-transform: none; letter-spacing: .01em; }
 .hero.beans-bg .btn { font: 600 1rem/1 "Outfit", system-ui, sans-serif; text-transform: none; letter-spacing: .01em; border-radius: 999px; }
 .hero.beans-bg .status-pill { font: 700 .92rem/1.2 "Nunito", system-ui, sans-serif; text-transform: none; letter-spacing: 0; border-radius: 999px; }
+
+/* "the perfect pair" section: soft yellow pinstripe background */
+.section.sweets { background: #fff url("assets/brand/stripes.png") 0 0 / 72px auto repeat; }
