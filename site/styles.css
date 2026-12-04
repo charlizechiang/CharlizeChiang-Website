@@ -705,3 +705,10 @@ html.a11y-readable { --font-display: Verdana, Arial, sans-serif; --font-body: Ve
 .section.sweets figcaption { font-family: "Outfit", system-ui, sans-serif; font-weight: 800; letter-spacing: .08em; font-size: 1.1rem; }
 .section.sweets .sweet p, .section.sweets .sweets-note, .section.sweets .lead { font-size: .78rem; color: #3a352a; }
 .section.sweets .label { font-size: .78rem; }
+
+/* slide 1 (hero): back to the original Outfit / Nunito styling */
+.hero.beans-bg h1 { font-family: "Outfit", system-ui, sans-serif; font-weight: 300; letter-spacing: -.01em; line-height: 1.08; font-size: clamp(2rem, 4.6vw, 3.6rem); }
+.hero.beans-bg h1 strong { font-weight: 600; }
+.hero.beans-bg .float-word { font: 300 clamp(1rem, 2vw, 1.6rem)/1 "Outfit", system-ui, sans-serif; text-transform: none; letter-spacing: .01em; }
+.hero.beans-bg .btn { font: 600 1rem/1 "Outfit", system-ui, sans-serif; text-transform: none; letter-spacing: .01em; border-radius: 999px; }
+.hero.beans-bg .status-pill { font: 700 .92rem/1.2 "Nunito", system-ui, sans-serif; text-transform: none; letter-spacing: 0; border-radius: 999px; }
