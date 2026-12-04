@@ -617,3 +617,8 @@ html.a11y-motion *, html.a11y-motion *::before, html.a11y-motion *::after { anim
   .cm-head { grid-template-columns: 1fr; } .cm-head h2 { order: -1; }
   .cm-cols { grid-template-columns: 1fr; }
 }
+.cafe-menu .tag { background: none; padding: 0; margin-left: .45em; color: #8a8576; font: 600 .74rem/1 var(--font-body); letter-spacing: .02em; text-transform: lowercase; }
+.cafe-menu .tag::before { content: "("; } .cafe-menu .tag::after { content: ")"; }
+.cafe-menu .menu-list .desc, .cafe-menu .menu-list .note { color: #8a8576; font-style: normal; font-weight: 500; font-size: .84rem; }
+.cafe-menu .menu-list li { padding: 8px 0; }
+.cafe-menu .cm-group h3 .tag { font-size: .8rem; }
