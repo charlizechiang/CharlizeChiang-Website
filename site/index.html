@@ -119,11 +119,10 @@
     <!-- MARQUEE -->
     <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>come for the coffee, stay for the camaraderie</span><img class="marquee-dog" src="assets/brand/dog-cream.png" alt=""><span>come for the coffee, stay for the camaraderie</span><img class="marquee-dog" src="assets/brand/dog-cream.png" alt=""><span>come for the coffee, stay for the camaraderie</span><img class="marquee-dog" src="assets/brand/dog-cream.png" alt=""><span>come for the coffee, stay for the camaraderie</span><img class="marquee-dog" src="assets/brand/dog-cream.png" alt=""><span>come for the coffee, stay for the camaraderie</span><img class="marquee-dog" src="assets/brand/dog-cream.png" alt=""><span>come for the coffee, stay for the camaraderie</span><img class="marquee-dog" src="assets/brand/dog-cream.png" alt=""><span>come for the coffee, stay for the camaraderie</span><img class="marquee-dog" src="assets/brand/dog-cream.png" alt=""><span>come for the coffee, stay for the camaraderie</span><img class="marquee-dog" src="assets/brand/dog-cream.png" alt=""></div></div>
 
-    <!-- CUSTOMER FAVORITES (menu-card style) -->
+    <!-- SIGNATURE DRINKS -->
     <section class="section favs" aria-labelledby="favs-title">
       <div class="container menu-card">
-        <div class="mc-top"><span>menu</span><a class="ext" href="https://www.instagram.com/flatwhitecoffeeusa/" target="_blank" rel="noopener">@flatwhitecoffeeusa<span class="sr-only"> on Instagram (opens in a new tab)</span></a></div>
-        <h2 id="favs-title" class="mc-title">customer favorites</h2>
+        <h2 id="favs-title" class="mc-title">signature</h2>
         <div class="mc-grid">
           <article class="mc">
             <div class="mc-img"><img src="assets/cutouts/einspanner.webp" alt="Iced Einspänner topped with house-made cream and cocoa" loading="lazy"></div>
@@ -161,9 +160,6 @@
             <p class="mc-sub">roasted green tea latte</p>
             <p class="mc-ing">hojicha / milk</p>
           </article>
-        </div>
-        <div class="actions" style="justify-content:center">
-          <a class="btn btn-primary" href="#menu">see the full menu</a>
         </div>
       </div>
     </section>
@@ -243,27 +239,16 @@
       </div>
     </section>
 
-    <!-- MENU -->
-    <section class="section menu-wrap" id="menu" aria-labelledby="menu-title">
+    <!-- MENU (illustrated cafe menu) -->
+    <section class="section cafe-menu" id="menu" aria-labelledby="menu-title">
       <div class="container">
-        <span class="label">(drinks)</span>
-        <h2 id="menu-title">the menu</h2>
-        <div class="frame menu-banner" data-placeholder="drinks lineup">
-          <img src="assets/photos/drinks-pour-lineup.jpg" alt="Milk being poured into a row of iced drinks: matcha lattes, a strawberry matcha, a Biscoff latte, a cream-top latte and an espresso tonic" loading="lazy">
+        <div class="cm-head">
+          <img class="cm-doodle cm-barista" src="assets/doodles/dog-barista.png" alt="" aria-hidden="true">
+          <h2 id="menu-title">the<br>menu</h2>
         </div>
-        <p class="muted">Food, add-ons and milk alternatives are on our <a class="ext" href="https://flat-white-coffee-cypress.cloveronline.com/menu/all" target="_blank" rel="noopener">online ordering page<span class="sr-only"> (opens in a new tab)</span></a>.</p>
-
-        <div class="tabs" role="tablist" aria-label="Menu categories">
-          <button role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="true">coffee</button>
-          <button role="tab" id="tab-signature" aria-controls="panel-signature" aria-selected="false" tabindex="-1">signature &amp; tea latte</button>
-          <button role="tab" id="tab-matcha" aria-controls="panel-matcha" aria-selected="false" tabindex="-1">matcha</button>
-          <button role="tab" id="tab-tea" aria-controls="panel-tea" aria-selected="false" tabindex="-1">loose leaf tea</button>
-          <button role="tab" id="tab-noncoffee" aria-controls="panel-noncoffee" aria-selected="false" tabindex="-1">non-coffee</button>
-        </div>
-
-        <div class="menu-panel" role="tabpanel" id="panel-coffee" aria-labelledby="tab-coffee" tabindex="0">
-          <div class="menu-cols">
-            <div class="menu-group">
+        <div class="cm-cols">
+          <div class="cm-col">
+            <div class="cm-group">
               <h3>black coffee</h3>
               <ul class="menu-list">
                 <li><span class="item">Drip <em class="note">until 11 am</em></span><span class="price">3.45</span></li>
@@ -274,7 +259,7 @@
                 <li><span class="item">Tonic Espresso</span><span class="price">6.25</span></li>
               </ul>
             </div>
-            <div class="menu-group">
+            <div class="cm-group">
               <h3>milk coffee</h3>
               <ul class="menu-list">
                 <li><span class="item">Flat White</span><span class="price">4.45</span></li>
@@ -292,20 +277,7 @@
                 <li><span class="item">Coconut Mocha Latte</span><span class="price">5.50</span></li>
               </ul>
             </div>
-          </div>
-        </div>
-
-        <div class="menu-panel" role="tabpanel" id="panel-signature" aria-labelledby="tab-signature" tabindex="0" hidden>
-          <div class="menu-cols">
-            <div class="menu-group">
-              <h3>signature</h3>
-              <ul class="menu-list">
-                <li><span class="item">Einspänner <span class="tag">iced only</span><span class="desc">short latte + house-made cream</span></span><span class="price">5.75</span></li>
-                <li><span class="item">Family Brew <span class="tag">iced only</span><span class="desc">cold brew + simple syrup + oat milk</span></span><span class="price">6.00</span></li>
-                <li><span class="item">Mango Cream Cold Brew <span class="tag">iced only</span><span class="desc">mango cold brew + house-made cream</span></span><span class="price">6.25</span></li>
-              </ul>
-            </div>
-            <div class="menu-group">
+            <div class="cm-group">
               <h3>tea latte</h3>
               <ul class="menu-list">
                 <li><span class="item">Hojicha</span><span class="price">5.75</span></li>
@@ -313,12 +285,18 @@
                 <li><span class="item">Vanilla Chai</span><span class="price">5.75</span></li>
               </ul>
             </div>
+            <img class="cm-doodle cm-latte" src="assets/doodles/dog-latte.png" alt="" aria-hidden="true">
           </div>
-        </div>
-
-        <div class="menu-panel" role="tabpanel" id="panel-matcha" aria-labelledby="tab-matcha" tabindex="0" hidden>
-          <div class="menu-cols">
-            <div class="menu-group">
+          <div class="cm-col">
+            <div class="cm-group">
+              <h3>signature</h3>
+              <ul class="menu-list">
+                <li><span class="item">Einspänner <span class="tag">iced only</span><span class="desc">short latte + house-made cream</span></span><span class="price">5.75</span></li>
+                <li><span class="item">Family Brew <span class="tag">iced only</span><span class="desc">cold brew + simple syrup + oat milk</span></span><span class="price">6.00</span></li>
+                <li><span class="item">Mango Cream Cold Brew <span class="tag">iced only</span><span class="desc">mango cold brew + house-made cream</span></span><span class="price">6.25</span></li>
+              </ul>
+            </div>
+            <div class="cm-group">
               <h3>matcha</h3>
               <ul class="menu-list">
                 <li><span class="item">Matcha Latte</span><span class="price">5.75</span></li>
@@ -326,7 +304,7 @@
                 <li><span class="item">Strawberry Matcha <span class="tag">iced only</span></span><span class="price">5.75</span></li>
               </ul>
             </div>
-            <div class="menu-group">
+            <div class="cm-group">
               <h3>ceremonial matcha</h3>
               <ul class="menu-list">
                 <li><span class="item">Matcha Latte</span><span class="price">5.50</span></li>
@@ -334,41 +312,8 @@
                 <li><span class="item">Mango Matcha Tonic <span class="tag">iced only</span></span><span class="price">6.25</span></li>
               </ul>
             </div>
-          </div>
-        </div>
-
-        <div class="menu-panel" role="tabpanel" id="panel-tea" aria-labelledby="tab-tea" tabindex="0" hidden>
-          <div class="menu-cols menu-cols--3">
-            <div class="menu-group">
-              <h3>green tea</h3>
-              <ul class="menu-list">
-                <li><span class="item">Jasmine</span><span class="price">4.75</span></li>
-                <li><span class="item">Mango Tango</span><span class="price">4.75</span></li>
-                <li><span class="item">Strawberry Basil</span><span class="price">4.75</span></li>
-              </ul>
-            </div>
-            <div class="menu-group">
-              <h3>black tea</h3>
-              <ul class="menu-list">
-                <li><span class="item">Earl Grey</span><span class="price">4.75</span></li>
-                <li><span class="item">Peach Apricot</span><span class="price">4.75</span></li>
-              </ul>
-            </div>
-            <div class="menu-group">
-              <h3>herbal tea <span class="tag tag--soft">caffeine-free</span></h3>
-              <ul class="menu-list">
-                <li><span class="item">Lychee Mariposa</span><span class="price">4.75</span></li>
-                <li><span class="item">Black Forest Berry</span><span class="price">4.75</span></li>
-                <li><span class="item">Lavender Raspberry</span><span class="price">4.75</span></li>
-                <li><span class="item">Chamomile Lavender</span><span class="price">4.75</span></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="menu-panel" role="tabpanel" id="panel-noncoffee" aria-labelledby="tab-noncoffee" tabindex="0" hidden>
-          <div class="menu-cols">
-            <div class="menu-group">
+            <img class="cm-doodle cm-cup" src="assets/doodles/dog-cup.png" alt="" aria-hidden="true">
+            <div class="cm-group">
               <h3>non-coffee</h3>
               <ul class="menu-list">
                 <li><span class="item">Hot Chocolate</span><span class="price">4.45</span></li>
@@ -378,8 +323,37 @@
                 <li><span class="item">Strawberry Lemonade</span><span class="price">4.45</span></li>
               </ul>
             </div>
+            <div class="cm-group">
+              <h3>green tea</h3>
+              <ul class="menu-list">
+                <li><span class="item">Jasmine</span><span class="price">4.75</span></li>
+                <li><span class="item">Mango Tango</span><span class="price">4.75</span></li>
+                <li><span class="item">Strawberry Basil</span><span class="price">4.75</span></li>
+              </ul>
+            </div>
+            <div class="cm-group">
+              <h3>black tea</h3>
+              <ul class="menu-list">
+                <li><span class="item">Earl Grey</span><span class="price">4.75</span></li>
+                <li><span class="item">Peach Apricot</span><span class="price">4.75</span></li>
+              </ul>
+            </div>
+            <div class="cm-group">
+              <h3>herbal tea · caffeine-free</h3>
+              <ul class="menu-list">
+                <li><span class="item">Lychee Mariposa</span><span class="price">4.75</span></li>
+                <li><span class="item">Black Forest Berry</span><span class="price">4.75</span></li>
+                <li><span class="item">Lavender Raspberry</span><span class="price">4.75</span></li>
+                <li><span class="item">Chamomile Lavender</span><span class="price">4.75</span></li>
+              </ul>
+            </div>
           </div>
         </div>
+        <p class="cm-note">Food, add-ons and milk alternatives are on our <a class="ext" href="https://flat-white-coffee-cypress.cloveronline.com/menu/all" target="_blank" rel="noopener">online ordering page<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+      <div class="cm-band">
+        <span>mon–sat 6:30 am – 6 pm · sun 8:30 am – 2:30 pm</span>
+        <span>drip coffee served until 11 am</span>
       </div>
     </section>
 
