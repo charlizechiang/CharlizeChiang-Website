@@ -682,3 +682,26 @@ strong, b { font-weight: 400; text-decoration: underline; text-decoration-thickn
 
 /* accessibility "readable font" still switches to a plain font */
 html.a11y-readable { --font-display: Verdana, Arial, sans-serif; --font-body: Verdana, Arial, sans-serif; }
+
+/* slides 1, 3, 4, 5: titles + small words in the beans & merch typefaces */
+.hero.beans-bg, .marquee, .section.favs, .section.clips, .section.sweets { --font-display: "Outfit", system-ui, sans-serif; --font-body: "Nunito", system-ui, sans-serif; font-family: var(--font-body); font-size: 1.0625rem; }
+.hero.beans-bg h1, .section.favs h2, .section.clips h2, .section.sweets h2 { font-family: "Outfit", system-ui, sans-serif; font-weight: 800; letter-spacing: -.03em; line-height: .95; }
+.hero-copy h1 { font-size: clamp(2.4rem, 5.2vw, 4.2rem); }
+.hero-copy h1 strong { font-weight: 800; text-decoration: none; }
+.mc-title { font-size: clamp(3rem, 7vw, 5.4rem); }
+.hero.beans-bg .float-word, .hero.beans-bg .status-pill, .hero.beans-bg .btn,
+.marquee span, .section.favs .mc-name, .section.favs .mc-sub, .section.favs .mc-ing,
+.section.clips figcaption, .section.clips figcaption strong, .section.sweets .label, .section.sweets .lead,
+.section.sweets figcaption, .section.sweets .sweet p, .section.sweets .sweets-note {
+  font-family: "Nunito", system-ui, sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; font-style: normal;
+}
+.hero.beans-bg .float-word { font-size: clamp(.85rem, 1.3vw, 1.05rem); }
+.hero.beans-bg .btn, .hero.beans-bg .status-pill { font-size: .82rem; }
+.marquee span { font-size: .95rem; }
+.section.favs .mc-name { font-family: "Outfit", system-ui, sans-serif; font-weight: 800; letter-spacing: .01em; font-size: 1.2rem; }
+.section.favs .mc-sub, .section.favs .mc-ing { font-size: .74rem; }
+.section.clips figcaption { font-size: .78rem; line-height: 1.5; }
+.section.clips figcaption strong { font-family: "Outfit", system-ui, sans-serif; font-weight: 800; letter-spacing: .01em; font-size: 1.3rem; text-decoration: none; }
+.section.sweets figcaption { font-family: "Outfit", system-ui, sans-serif; font-weight: 800; letter-spacing: .08em; font-size: 1.1rem; }
+.section.sweets .sweet p, .section.sweets .sweets-note, .section.sweets .lead { font-size: .78rem; color: #3a352a; }
+.section.sweets .label { font-size: .78rem; }
