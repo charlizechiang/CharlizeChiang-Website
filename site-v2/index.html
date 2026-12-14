@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flat White Coffee · Cypress, CA</title>
+  <meta name="description" content="Flat White Coffee is a neighborhood coffee shop in Cypress, CA. Come for the coffee, stay for the camaraderie. Espresso, signature lattes, ceremonial matcha, loose leaf tea and seasonal drinks.">
+  <meta property="og:title" content="Flat White Coffee · Cypress, CA">
+  <meta property="og:description" content="Come for the coffee, stay for the camaraderie.">
+  <meta property="og:image" content="assets/brand/logo.png">
+  <link rel="icon" href="assets/brand/cursor-pointer.png">
+  <link rel="preload" href="assets/fonts/manrope-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Outfit + Nunito are only used by the beans & merch collage -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lc.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Flat White Coffee",
+    "telephone": "+1-714-699-1387",
+    "address": { "@type": "PostalAddress", "streetAddress": "4941 Lincoln Avenue", "addressLocality": "Cypress", "addressRegion": "CA", "postalCode": "90630", "addressCountry": "US" },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "06:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:30", "closes": "14:30" }
+    ],
+    "sameAs": ["https://www.instagram.com/flatwhitecoffeeusa/"],
+    "hasMenu": "https://flat-white-coffee-cypress.cloveronline.com/menu/all"
+  }
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="lc-header">
+    <div class="container bar">
+      <a class="wordmark" href="index.html"><img src="assets/brand/logo.png" alt="" width="38" height="30"><span>flat <b>white</b> coffee</span><span class="sr-only"> home</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Open navigation</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="location.html" data-nav="location">Location &amp; Hours</a>
+        <a href="about.html" data-nav="about">About Us</a>
+        <a href="https://flat-white-coffee-cypress.cloveronline.com/menu/all" target="_blank" rel="noopener">Order Online<span class="sr-only"> (opens Clover in a new tab)</span></a>
+        <a href="https://www.instagram.com/flatwhitecoffeeusa/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="lc-hero" aria-labelledby="hero-title">
+      <div class="media hero-bg">
+        <video src="assets/video/cafe-hero.mp4" poster="assets/video/cafe-hero-poster.jpg" muted loop playsinline autoplay preload="auto" aria-label="Guests working, sipping and reading at Flat White"></video>
+      </div>
+      <div class="container">
+        <h1 id="hero-title">Come for the <em>coffee</em>, stay for the <em>camaraderie</em>.</h1>
+        <div class="actions">
+          <a class="btn btn-primary" href="#menu">Our menu</a>
+          <a class="btn btn-light" href="https://flat-white-coffee-cypress.cloveronline.com/menu/all" target="_blank" rel="noopener">Order online<span class="sr-only"> (opens Clover in a new tab)</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRIPE BAND -->
+    <section class="lc-band stripes" aria-labelledby="intro-title">
+      <div class="container">
+        <h2 id="intro-title">A space where <em>coffee</em><br>and <em>connection</em> meet</h2>
+        <p>We're a neighborhood coffee shop on Lincoln Avenue in Cypress. We're here to be a part of your daily routine, and to foster a space where you can unwind, savor your coffee, and cultivate meaningful connections.</p>
+      </div>
+    </section>
+
+    <!-- MENU CARDS -->
+    <section class="section" id="menu" aria-labelledby="menu-title">
+      <div class="container lc-split">
+        <div class="intro">
+          <h2 id="menu-title">Discover our <em>menu</em></h2>
+          <p>From a quick drip on the way to work to a slow afternoon matcha. Drinks made with care, every cup, every day.</p>
+          <img class="doodle" src="assets/doodles/dog-latte.png" alt="" aria-hidden="true">
+        </div>
+        <div class="cards">
+          <a class="card" href="#m-black">
+            <div class="frame"><img src="assets/photos/latte-art-saucer.jpg" alt="A latte with rosetta latte art on a saucer" loading="lazy" style="object-position:58% 50%"></div>
+            <span class="arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="cap">Coffee &amp; Espresso</span>
+          </a>
+          <a class="card" href="#m-signature">
+            <div class="frame"><img src="assets/photos/einspanner.jpg" alt="An iced einspänner topped with house-made cream" loading="lazy" style="object-position:50% 40%"></div>
+            <span class="arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="cap">Signatures</span>
+          </a>
+          <a class="card" href="#m-matcha">
+            <div class="frame"><img src="assets/photos/matcha-commune.jpg" alt="An iced matcha latte next to a bag of matcha and a whisk" loading="lazy" style="object-position:45% 55%"></div>
+            <span class="arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="cap">Matcha</span>
+          </a>
+          <a class="card" href="#m-tealatte">
+            <div class="frame"><img src="assets/photos/four-drinks.jpg" alt="Four Flat White drinks on a wooden table" loading="lazy" style="object-position:50% 65%"></div>
+            <span class="arrow" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="cap">Tea &amp; Non-Coffee</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL MENU -->
+    <section class="section lc-menu" aria-labelledby="full-menu-title">
+      <div class="container">
+        <div class="head">
+          <h2 id="full-menu-title">The full <em>menu</em></h2>
+          <p>Mon–Sat 6:30 am – 6 pm · Sun 8:30 am – 2:30 pm · drip until 11 am</p>
+        </div>
+        <div class="menu-cols">
+          <div class="m-group" id="m-black">
+            <h3>black coffee</h3>
+            <ul>
+              <li><span class="item">Drip <em class="note">until 11 am</em></span><span class="price">3.45</span></li>
+              <li><span class="item">Espresso</span><span class="price">3.50</span></li>
+              <li><span class="item">Americano</span><span class="price">4.25</span></li>
+              <li><span class="item">Pour Over</span><span class="price">5.75</span></li>
+              <li><span class="item">Cold Brew</span><span class="price">5.75</span></li>
+              <li><span class="item">Tonic Espresso</span><span class="price">6.25</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-milk">
+            <h3>milk coffee</h3>
+            <ul>
+              <li><span class="item">Flat White</span><span class="price">4.45</span></li>
+              <li><span class="item">Cappuccino</span><span class="price">4.45</span></li>
+              <li><span class="item">Cortado</span><span class="price">4.45</span></li>
+              <li><span class="item">Macchiato</span><span class="price">4.45</span></li>
+              <li><span class="item">Latte</span><span class="price">5.00</span></li>
+              <li><span class="item">Flavored Latte<span class="desc">vanilla · caramel · hazelnut · mocha · white mocha · lavender · sugar-free vanilla</span></span><span class="price">5.50</span></li>
+              <li><span class="item">Iced Flat White<span class="desc">double espresso + less milk</span></span><span class="price">4.75</span></li>
+              <li><span class="item">Biscoff Latte <span class="tag">iced only</span><span class="desc">brown sugar syrup + biscoff</span></span><span class="price">6.25</span></li>
+              <li><span class="item">Spanish Latte<span class="desc">condensed milk + cinnamon</span></span><span class="price">5.75</span></li>
+              <li><span class="item">Honey Oat Latte</span><span class="price">6.25</span></li>
+              <li><span class="item">Strawberry Latte <span class="tag">iced only</span></span><span class="price">5.50</span></li>
+              <li><span class="item">Honey Lavender Latte</span><span class="price">5.50</span></li>
+              <li><span class="item">Coconut Mocha Latte</span><span class="price">5.50</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-signature">
+            <h3>signature</h3>
+            <ul>
+              <li><span class="item">Einspänner <span class="tag">iced only</span><span class="desc">short latte + house-made cream</span></span><span class="price">5.75</span></li>
+              <li><span class="item">Family Brew <span class="tag">iced only</span><span class="desc">cold brew + simple syrup + oat milk</span></span><span class="price">6.00</span></li>
+              <li><span class="item">Mango Cream Cold Brew <span class="tag">iced only</span><span class="desc">mango cold brew + house-made cream</span></span><span class="price">6.25</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-matcha">
+            <h3>matcha</h3>
+            <ul>
+              <li><span class="item">Matcha Latte</span><span class="price">5.75</span></li>
+              <li><span class="item">Lavender Matcha</span><span class="price">5.75</span></li>
+              <li><span class="item">Strawberry Matcha <span class="tag">iced only</span></span><span class="price">5.75</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-ceremonial">
+            <h3>ceremonial matcha</h3>
+            <ul>
+              <li><span class="item">Matcha Latte</span><span class="price">5.50</span></li>
+              <li><span class="item">Matcha Tonic <span class="tag">iced only</span></span><span class="price">6.00</span></li>
+              <li><span class="item">Mango Matcha Tonic <span class="tag">iced only</span></span><span class="price">6.25</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-tealatte">
+            <h3>tea latte</h3>
+            <ul>
+              <li><span class="item">Hojicha</span><span class="price">5.75</span></li>
+              <li><span class="item">Chai</span><span class="price">5.75</span></li>
+              <li><span class="item">Vanilla Chai</span><span class="price">5.75</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-noncoffee">
+            <h3>non-coffee</h3>
+            <ul>
+              <li><span class="item">Hot Chocolate</span><span class="price">4.45</span></li>
+              <li><span class="item">Chocolate Milk</span><span class="price">4.45</span></li>
+              <li><span class="item">Strawberry Milk</span><span class="price">4.00</span></li>
+              <li><span class="item">Mango Lemonade</span><span class="price">4.45</span></li>
+              <li><span class="item">Strawberry Lemonade</span><span class="price">4.45</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-green">
+            <h3>green tea</h3>
+            <ul>
+              <li><span class="item">Jasmine</span><span class="price">4.75</span></li>
+              <li><span class="item">Mango Tango</span><span class="price">4.75</span></li>
+              <li><span class="item">Strawberry Basil</span><span class="price">4.75</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-blacktea">
+            <h3>black tea</h3>
+            <ul>
+              <li><span class="item">Earl Grey</span><span class="price">4.75</span></li>
+              <li><span class="item">Peach Apricot</span><span class="price">4.75</span></li>
+            </ul>
+          </div>
+          <div class="m-group" id="m-herbal">
+            <h3>herbal tea · caffeine-free</h3>
+            <ul>
+              <li><span class="item">Lychee Mariposa</span><span class="price">4.75</span></li>
+              <li><span class="item">Black Forest Berry</span><span class="price">4.75</span></li>
+              <li><span class="item">Lavender Raspberry</span><span class="price">4.75</span></li>
+              <li><span class="item">Chamomile Lavender</span><span class="price">4.75</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="menu-foot">Food, add-ons and milk alternatives are on our <a href="https://flat-white-coffee-cypress.cloveronline.com/menu/all" target="_blank" rel="noopener">online ordering page<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      </div>
+    </section>
+
+    <!-- BEANS & MERCH (collage) -->
+    <section class="shop-collage" aria-labelledby="shop-title">
+      <div class="shop-bg" aria-hidden="true"></div>
+      <div class="container collage-board">
+        <div class="paper paper-poster">
+          <span class="paper-small">take a little home</span>
+          <h2 id="shop-title">beans &amp; merch</h2>
+          <div class="paper-meta"><span>flat white coffee</span><span>cypress, ca</span></div>
+          <p class="paper-fine">Pick them up at the café. Just ask at the counter. Nothing beats taking a little of the camaraderie home with you.</p>
+        </div>
+
+        <figure class="polaroid pol-tee"><img src="assets/photos/tee-olive.jpg" alt="Olive Flat White Coffee tee with the embroidered dog logo" loading="lazy" style="object-position:50% 40%"></figure>
+        <figure class="polaroid pol-beans"><img src="assets/photos/beans-trio.jpg" alt="Three bags of Flat White single origin coffee" loading="lazy"></figure>
+        <figure class="polaroid pol-pour"><img src="assets/photos/pour-over-overhead.jpg" alt="Overhead view of a pour over, a chocolate salt bread on a tray and a bag of Flat White beans" loading="lazy" style="object-position:50% 55%"></figure>
+        <figure class="polaroid pol-tees"><img src="assets/photos/tee-cream.jpg" alt="Cream Flat White Coffee tee with the embroidered dog logo" loading="lazy" style="object-position:50% 40%"></figure>
+        <figure class="polaroid pol-shelf"><img src="assets/photos/cafe-shelves.jpg" alt="Shelves of coffee bean bags, tumblers and merch at the café" loading="lazy" style="object-position:70% 50%"></figure>
+
+        <div class="paper paper-menu">
+          <h3>flat white</h3>
+          <p class="pm-head">coffee beans</p>
+          <ul>
+            <li><strong>Rotating single origins</strong><span>a new selection on the shelf every few weeks</span></li>
+          </ul>
+          <p class="pm-head">merch</p>
+          <ul>
+            <li><strong>Embroidered pup tee</strong><span>cream · charcoal · olive</span></li>
+            <li><strong>Tumblers &amp; brew gear</strong><span>on the shelf by the bench</span></li>
+          </ul>
+          <p class="pm-foot">ask a barista what's fresh</p>
+        </div>
+
+        <span class="sticker st-1" aria-hidden="true"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M18 22h52v24c0 14-10 24-26 24S18 60 18 46z"/><path d="M70 30c14-2 16 20 0 20"/><path d="M28 32v26M38 32v30M48 32v30M58 32v26"/><path d="M8 72c20 6 64 6 84 0"/></svg></span>
+        <span class="sticker st-2" aria-hidden="true"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M14 52c-4-22 14-38 36-38s40 14 36 36c-2 14-16 20-36 20S16 66 14 52z"/><path d="M50 30c-10 0-16 8-14 16 2 9 14 12 22 6 7-5 6-15-2-17-6-2-10 4-7 8"/></svg></span>
+        <span class="sticker st-3" aria-hidden="true"><img src="assets/brand/dog-green.png" alt=""></span>
+        <span class="sticker st-4" aria-hidden="true"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M20 14h48v40c0 10-8 18-18 18H38c-10 0-18-8-18-18z"/><path d="M68 24c16 0 16 26 0 26"/><path d="M20 28h48M20 42h48M34 14v58M50 14v58"/></svg></span>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="section lc-ig" aria-labelledby="ig-title">
+      <div class="container">
+        <span class="eyebrow">Follow along</span>
+        <h2 id="ig-title">The little <em>moments</em></h2>
+        <a class="handle" href="https://www.instagram.com/flatwhitecoffeeusa/" target="_blank" rel="noopener">@flatwhitecoffeeusa<span class="sr-only"> on Instagram (opens in a new tab)</span></a>
+        <p class="muted" style="margin-top:12px">New drinks, pop-ups and everyday moments at the café.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lc-footer">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <a class="wordmark" href="index.html"><img src="assets/brand/logo-cream.png" alt="" width="38" height="30"><span>flat <b>white</b> coffee</span><span class="sr-only"> home</span></a>
+          <p class="tag-line">Come for the coffee, stay for the camaraderie.</p>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <p><a href="https://maps.google.com/?q=4941+Lincoln+Avenue+Cypress+CA+90630" target="_blank" rel="noopener">4941 Lincoln Avenue<br>Cypress, CA 90630<span class="sr-only"> (opens Google Maps in a new tab)</span></a></p>
+          <p><a href="tel:+17146991387">(714) 699-1387</a></p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>Mon–Sat · 6:30 am – 6 pm</p>
+          <p>Sun · 8:30 am – 2:30 pm</p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="location.html">Location &amp; Hours</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="https://flat-white-coffee-cypress.cloveronline.com/menu/all" target="_blank" rel="noopener">Order Online<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.instagram.com/flatwhitecoffeeusa/" target="_blank" rel="noopener">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="accessibility.html">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">© <span class="year">2026</span> Flat White Coffee · Cypress, California</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
